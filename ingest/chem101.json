@@ -1,0 +1,66 @@
+{
+  "doc_id": "chem101",
+  "title": "Chemistry 101",
+  "version": "v1",
+  "num_pages": 3,
+  "paragraphs": [
+    {
+      "page_no": 1,
+      "text": "Chemical kinetics studies the rates of chemical processes. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T))."
+    },
+    {
+      "page_no": 1,
+      "text": "The order of a reaction determines how concentration affects the rate. Zero, first, and second-order reactions have characteristic rate laws."
+    },
+    {
+      "page_no": 2,
+      "text": "Catalysts lower the activation energy Ea, increasing the reaction rate without being consumed. Heterogeneous catalysts provide active sites."
+    }
+  ],
+  "tables": [
+    {
+      "page_no": 2,
+      "headers": [
+        "Temperature (K)",
+        "Rate constant k (s^-1)"
+      ],
+      "rows": [
+        [
+          "290",
+          "0.015"
+        ],
+        [
+          "300",
+          "0.022"
+        ],
+        [
+          "310",
+          "0.031"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 380,
+        "x2": 760,
+        "y2": 520,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Example rate constants at various temperatures"
+    }
+  ],
+  "images": [
+    {
+      "page_no": 3,
+      "caption": "Energy diagram illustrating activation energy Ea and transition state",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    }
+  ]
+}

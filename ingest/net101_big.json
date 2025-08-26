@@ -1,0 +1,2027 @@
+{
+  "doc_id": "net101_big",
+  "title": "Computer Networks 101 (Extended)",
+  "version": "v1",
+  "num_pages": 40,
+  "paragraphs": [
+    {
+      "page_no": 1,
+      "text": "OSI model note 1: The Physical layer interfaces with 5G NR and supports protocols like POP3. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 2,
+      "text": "OSI model note 2: The Data Link layer interfaces with Wi‑Fi 6E and supports protocols like IMAP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 3,
+      "text": "OSI model note 3: The Network layer interfaces with Wi‑Fi 6 and supports protocols like HTTP/1.1. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 4,
+      "text": "OSI model note 4: The Data Link layer interfaces with fiber and supports protocols like NTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 5,
+      "text": "OSI model note 5: The Transport layer interfaces with fiber and supports protocols like SMTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 6,
+      "text": "OSI model note 6: The Physical layer interfaces with satellite link and supports protocols like HTTP/1.1. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 7,
+      "text": "OSI model note 7: The Transport layer interfaces with fiber and supports protocols like DNS. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 8,
+      "text": "OSI model note 8: The Physical layer interfaces with Wi‑Fi 6E and supports protocols like SMTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 9,
+      "text": "OSI model note 9: The Session layer interfaces with Wi‑Fi 6E and supports protocols like HTTP/1.1. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 10,
+      "text": "OSI model note 10: The Application layer interfaces with twisted-pair copper and supports protocols like HTTP/2. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 11,
+      "text": "OSI model note 11: The Physical layer interfaces with 5G NR and supports protocols like DNS. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 12,
+      "text": "OSI model note 12: The Application layer interfaces with satellite link and supports protocols like DNS. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 13,
+      "text": "OSI model note 13: The Transport layer interfaces with coax and supports protocols like SMTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 14,
+      "text": "OSI model note 14: The Physical layer interfaces with Wi‑Fi 6E and supports protocols like POP3. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 15,
+      "text": "OSI model note 15: The Session layer interfaces with twisted-pair copper and supports protocols like HTTP/2. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 16,
+      "text": "OSI model note 16: The Physical layer interfaces with twisted-pair copper and supports protocols like DNS. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 17,
+      "text": "OSI model note 17: The Physical layer interfaces with fiber and supports protocols like NTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 18,
+      "text": "OSI model note 18: The Session layer interfaces with coax and supports protocols like HTTP/3 (QUIC). Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 19,
+      "text": "OSI model note 19: The Session layer interfaces with Wi‑Fi 6 and supports protocols like HTTP/2. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 20,
+      "text": "OSI model note 20: The Transport layer interfaces with satellite link and supports protocols like TLS 1.3. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 21,
+      "text": "OSI model note 21: The Data Link layer interfaces with satellite link and supports protocols like NTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 22,
+      "text": "OSI model note 22: The Session layer interfaces with Wi‑Fi 6 and supports protocols like SSH. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 23,
+      "text": "OSI model note 23: The Application layer interfaces with satellite link and supports protocols like POP3. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 24,
+      "text": "OSI model note 24: The Transport layer interfaces with 5G NR and supports protocols like IMAP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 25,
+      "text": "OSI model note 25: The Application layer interfaces with 5G NR and supports protocols like HTTP/2. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 26,
+      "text": "OSI model note 26: The Transport layer interfaces with 5G NR and supports protocols like NTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 27,
+      "text": "OSI model note 27: The Physical layer interfaces with satellite link and supports protocols like NTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 28,
+      "text": "OSI model note 28: The Application layer interfaces with Wi‑Fi 6E and supports protocols like SSH. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 29,
+      "text": "OSI model note 29: The Network layer interfaces with twisted-pair copper and supports protocols like DNS. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 30,
+      "text": "OSI model note 30: The Session layer interfaces with Wi‑Fi 6E and supports protocols like POP3. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 31,
+      "text": "OSI model note 31: The Data Link layer interfaces with satellite link and supports protocols like TLS 1.3. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 32,
+      "text": "OSI model note 32: The Network layer interfaces with coax and supports protocols like TLS 1.3. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 33,
+      "text": "OSI model note 33: The Physical layer interfaces with Wi‑Fi 6E and supports protocols like SSH. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 34,
+      "text": "OSI model note 34: The Presentation layer interfaces with satellite link and supports protocols like HTTP/3 (QUIC). Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 35,
+      "text": "OSI model note 35: The Session layer interfaces with coax and supports protocols like TLS 1.3. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 36,
+      "text": "OSI model note 36: The Presentation layer interfaces with twisted-pair copper and supports protocols like NTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 37,
+      "text": "OSI model note 37: The Network layer interfaces with 5G NR and supports protocols like HTTP/1.1. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 38,
+      "text": "OSI model note 38: The Session layer interfaces with satellite link and supports protocols like NTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 39,
+      "text": "OSI model note 39: The Session layer interfaces with Wi‑Fi 6E and supports protocols like NTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 40,
+      "text": "OSI model note 40: The Data Link layer interfaces with Wi‑Fi 6E and supports protocols like NTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 1,
+      "text": "OSI model note 41: The Application layer interfaces with coax and supports protocols like SMTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 2,
+      "text": "OSI model note 42: The Data Link layer interfaces with coax and supports protocols like POP3. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 3,
+      "text": "OSI model note 43: The Physical layer interfaces with Wi‑Fi 6E and supports protocols like NTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 4,
+      "text": "OSI model note 44: The Transport layer interfaces with 5G NR and supports protocols like NTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 5,
+      "text": "OSI model note 45: The Data Link layer interfaces with twisted-pair copper and supports protocols like HTTP/1.1. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 6,
+      "text": "OSI model note 46: The Data Link layer interfaces with twisted-pair copper and supports protocols like DNS. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 7,
+      "text": "OSI model note 47: The Application layer interfaces with Wi‑Fi 6E and supports protocols like IMAP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 8,
+      "text": "OSI model note 48: The Network layer interfaces with Wi‑Fi 6E and supports protocols like HTTP/3 (QUIC). Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 9,
+      "text": "OSI model note 49: The Physical layer interfaces with Wi‑Fi 6E and supports protocols like HTTP/1.1. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 10,
+      "text": "OSI model note 50: The Data Link layer interfaces with twisted-pair copper and supports protocols like SMTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 11,
+      "text": "OSI model note 51: The Application layer interfaces with 5G NR and supports protocols like HTTP/3 (QUIC). Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 12,
+      "text": "OSI model note 52: The Presentation layer interfaces with coax and supports protocols like DNS. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 13,
+      "text": "OSI model note 53: The Presentation layer interfaces with twisted-pair copper and supports protocols like TLS 1.3. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 14,
+      "text": "OSI model note 54: The Presentation layer interfaces with coax and supports protocols like SSH. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 15,
+      "text": "OSI model note 55: The Transport layer interfaces with twisted-pair copper and supports protocols like HTTP/3 (QUIC). Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 16,
+      "text": "OSI model note 56: The Application layer interfaces with Wi‑Fi 6 and supports protocols like NTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 17,
+      "text": "OSI model note 57: The Physical layer interfaces with Wi‑Fi 6E and supports protocols like HTTP/3 (QUIC). Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 18,
+      "text": "OSI model note 58: The Data Link layer interfaces with 5G NR and supports protocols like HTTP/3 (QUIC). Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 19,
+      "text": "OSI model note 59: The Network layer interfaces with satellite link and supports protocols like SMTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 20,
+      "text": "OSI model note 60: The Session layer interfaces with twisted-pair copper and supports protocols like NTP. Each layer defines services and clear boundaries to limit coupling."
+    },
+    {
+      "page_no": 21,
+      "text": "TCP performance case 1: With RTT≈10 ms and bottleneck 100 Mbps, slow start raises cwnd to 80 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 22,
+      "text": "TCP performance case 2: With RTT≈120 ms and bottleneck 500 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 23,
+      "text": "TCP performance case 3: With RTT≈35 ms and bottleneck 500 Mbps, slow start raises cwnd to 40 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 24,
+      "text": "TCP performance case 4: With RTT≈35 ms and bottleneck 100 Mbps, slow start raises cwnd to 10 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 25,
+      "text": "TCP performance case 5: With RTT≈20 ms and bottleneck 100 Mbps, slow start raises cwnd to 80 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 26,
+      "text": "TCP performance case 6: With RTT≈80 ms and bottleneck 200 Mbps, slow start raises cwnd to 60 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 27,
+      "text": "TCP performance case 7: With RTT≈50 ms and bottleneck 500 Mbps, slow start raises cwnd to 60 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 28,
+      "text": "TCP performance case 8: With RTT≈50 ms and bottleneck 100 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 29,
+      "text": "TCP performance case 9: With RTT≈10 ms and bottleneck 1000 Mbps, slow start raises cwnd to 20 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 30,
+      "text": "TCP performance case 10: With RTT≈180 ms and bottleneck 500 Mbps, slow start raises cwnd to 20 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 31,
+      "text": "TCP performance case 11: With RTT≈35 ms and bottleneck 10 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 32,
+      "text": "TCP performance case 12: With RTT≈20 ms and bottleneck 1000 Mbps, slow start raises cwnd to 20 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 33,
+      "text": "TCP performance case 13: With RTT≈50 ms and bottleneck 1000 Mbps, slow start raises cwnd to 20 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 34,
+      "text": "TCP performance case 14: With RTT≈120 ms and bottleneck 500 Mbps, slow start raises cwnd to 80 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 35,
+      "text": "TCP performance case 15: With RTT≈10 ms and bottleneck 10 Mbps, slow start raises cwnd to 20 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 36,
+      "text": "TCP performance case 16: With RTT≈35 ms and bottleneck 100 Mbps, slow start raises cwnd to 60 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 37,
+      "text": "TCP performance case 17: With RTT≈10 ms and bottleneck 10 Mbps, slow start raises cwnd to 60 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 38,
+      "text": "TCP performance case 18: With RTT≈10 ms and bottleneck 1000 Mbps, slow start raises cwnd to 60 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 39,
+      "text": "TCP performance case 19: With RTT≈80 ms and bottleneck 100 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 40,
+      "text": "TCP performance case 20: With RTT≈20 ms and bottleneck 1000 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 1,
+      "text": "TCP performance case 21: With RTT≈80 ms and bottleneck 100 Mbps, slow start raises cwnd to 20 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 2,
+      "text": "TCP performance case 22: With RTT≈120 ms and bottleneck 10 Mbps, slow start raises cwnd to 80 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 3,
+      "text": "TCP performance case 23: With RTT≈50 ms and bottleneck 500 Mbps, slow start raises cwnd to 60 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 4,
+      "text": "TCP performance case 24: With RTT≈50 ms and bottleneck 1000 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 5,
+      "text": "TCP performance case 25: With RTT≈80 ms and bottleneck 100 Mbps, slow start raises cwnd to 80 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 6,
+      "text": "TCP performance case 26: With RTT≈35 ms and bottleneck 50 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 7,
+      "text": "TCP performance case 27: With RTT≈50 ms and bottleneck 1000 Mbps, slow start raises cwnd to 80 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 8,
+      "text": "TCP performance case 28: With RTT≈120 ms and bottleneck 10 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 9,
+      "text": "TCP performance case 29: With RTT≈10 ms and bottleneck 500 Mbps, slow start raises cwnd to 80 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 10,
+      "text": "TCP performance case 30: With RTT≈180 ms and bottleneck 1000 Mbps, slow start raises cwnd to 60 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 11,
+      "text": "TCP performance case 31: With RTT≈50 ms and bottleneck 500 Mbps, slow start raises cwnd to 20 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 12,
+      "text": "TCP performance case 32: With RTT≈120 ms and bottleneck 1000 Mbps, slow start raises cwnd to 80 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 13,
+      "text": "TCP performance case 33: With RTT≈10 ms and bottleneck 1000 Mbps, slow start raises cwnd to 40 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 14,
+      "text": "TCP performance case 34: With RTT≈50 ms and bottleneck 100 Mbps, slow start raises cwnd to 40 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 15,
+      "text": "TCP performance case 35: With RTT≈10 ms and bottleneck 10 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 16,
+      "text": "TCP performance case 36: With RTT≈10 ms and bottleneck 10 Mbps, slow start raises cwnd to 60 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 17,
+      "text": "TCP performance case 37: With RTT≈50 ms and bottleneck 200 Mbps, slow start raises cwnd to 60 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 18,
+      "text": "TCP performance case 38: With RTT≈35 ms and bottleneck 10 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 19,
+      "text": "TCP performance case 39: With RTT≈10 ms and bottleneck 100 Mbps, slow start raises cwnd to 80 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 20,
+      "text": "TCP performance case 40: With RTT≈35 ms and bottleneck 500 Mbps, slow start raises cwnd to 10 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 21,
+      "text": "TCP performance case 41: With RTT≈180 ms and bottleneck 50 Mbps, slow start raises cwnd to 60 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 22,
+      "text": "TCP performance case 42: With RTT≈120 ms and bottleneck 200 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 23,
+      "text": "TCP performance case 43: With RTT≈10 ms and bottleneck 100 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 24,
+      "text": "TCP performance case 44: With RTT≈35 ms and bottleneck 10 Mbps, slow start raises cwnd to 80 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 25,
+      "text": "TCP performance case 45: With RTT≈50 ms and bottleneck 10 Mbps, slow start raises cwnd to 80 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 26,
+      "text": "TCP performance case 46: With RTT≈80 ms and bottleneck 100 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 27,
+      "text": "TCP performance case 47: With RTT≈120 ms and bottleneck 100 Mbps, slow start raises cwnd to 10 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 28,
+      "text": "TCP performance case 48: With RTT≈10 ms and bottleneck 1000 Mbps, slow start raises cwnd to 10 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 29,
+      "text": "TCP performance case 49: With RTT≈120 ms and bottleneck 100 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 30,
+      "text": "TCP performance case 50: With RTT≈120 ms and bottleneck 200 Mbps, slow start raises cwnd to 10 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 31,
+      "text": "TCP performance case 51: With RTT≈20 ms and bottleneck 1000 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 32,
+      "text": "TCP performance case 52: With RTT≈80 ms and bottleneck 100 Mbps, slow start raises cwnd to 60 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 33,
+      "text": "TCP performance case 53: With RTT≈35 ms and bottleneck 1000 Mbps, slow start raises cwnd to 20 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 34,
+      "text": "TCP performance case 54: With RTT≈180 ms and bottleneck 50 Mbps, slow start raises cwnd to 20 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 35,
+      "text": "TCP performance case 55: With RTT≈80 ms and bottleneck 50 Mbps, slow start raises cwnd to 30 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 36,
+      "text": "TCP performance case 56: With RTT≈10 ms and bottleneck 1000 Mbps, slow start raises cwnd to 40 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 37,
+      "text": "TCP performance case 57: With RTT≈50 ms and bottleneck 200 Mbps, slow start raises cwnd to 20 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 38,
+      "text": "TCP performance case 58: With RTT≈20 ms and bottleneck 50 Mbps, slow start raises cwnd to 60 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 39,
+      "text": "TCP performance case 59: With RTT≈180 ms and bottleneck 10 Mbps, slow start raises cwnd to 40 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 40,
+      "text": "TCP performance case 60: With RTT≈120 ms and bottleneck 100 Mbps, slow start raises cwnd to 20 MSS before entering congestion avoidance; BDP guides buffer sizing and parallelism strategies."
+    },
+    {
+      "page_no": 1,
+      "text": "Routing design 1: Using OSPF with summarization at CIDR /22 reduces FIB size; at the edge ASN 65354 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 2,
+      "text": "Routing design 2: Using RIP with summarization at CIDR /23 reduces FIB size; at the edge ASN 64570 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 3,
+      "text": "Routing design 3: Using IS-IS with summarization at CIDR /28 reduces FIB size; at the edge ASN 65079 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 4,
+      "text": "Routing design 4: Using BGP with summarization at CIDR /20 reduces FIB size; at the edge ASN 65177 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 5,
+      "text": "Routing design 5: Using BGP with summarization at CIDR /23 reduces FIB size; at the edge ASN 64558 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 6,
+      "text": "Routing design 6: Using OSPF with summarization at CIDR /22 reduces FIB size; at the edge ASN 65404 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 7,
+      "text": "Routing design 7: Using IS-IS with summarization at CIDR /22 reduces FIB size; at the edge ASN 64912 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 8,
+      "text": "Routing design 8: Using OSPF with summarization at CIDR /24 reduces FIB size; at the edge ASN 65427 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 9,
+      "text": "Routing design 9: Using RIP with summarization at CIDR /23 reduces FIB size; at the edge ASN 64535 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 10,
+      "text": "Routing design 10: Using BGP with summarization at CIDR /22 reduces FIB size; at the edge ASN 65416 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 11,
+      "text": "Routing design 11: Using BGP with summarization at CIDR /22 reduces FIB size; at the edge ASN 64806 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 12,
+      "text": "Routing design 12: Using OSPF with summarization at CIDR /23 reduces FIB size; at the edge ASN 65507 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 13,
+      "text": "Routing design 13: Using OSPF with summarization at CIDR /23 reduces FIB size; at the edge ASN 65219 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 14,
+      "text": "Routing design 14: Using OSPF with summarization at CIDR /23 reduces FIB size; at the edge ASN 64731 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 15,
+      "text": "Routing design 15: Using BGP with summarization at CIDR /20 reduces FIB size; at the edge ASN 65291 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 16,
+      "text": "Routing design 16: Using BGP with summarization at CIDR /24 reduces FIB size; at the edge ASN 65073 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 17,
+      "text": "Routing design 17: Using OSPF with summarization at CIDR /23 reduces FIB size; at the edge ASN 65282 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 18,
+      "text": "Routing design 18: Using BGP with summarization at CIDR /24 reduces FIB size; at the edge ASN 64577 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 19,
+      "text": "Routing design 19: Using RIP with summarization at CIDR /23 reduces FIB size; at the edge ASN 65162 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 20,
+      "text": "Routing design 20: Using RIP with summarization at CIDR /23 reduces FIB size; at the edge ASN 64833 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 21,
+      "text": "Routing design 21: Using IS-IS with summarization at CIDR /20 reduces FIB size; at the edge ASN 64764 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 22,
+      "text": "Routing design 22: Using BGP with summarization at CIDR /22 reduces FIB size; at the edge ASN 65406 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 23,
+      "text": "Routing design 23: Using BGP with summarization at CIDR /28 reduces FIB size; at the edge ASN 64736 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 24,
+      "text": "Routing design 24: Using RIP with summarization at CIDR /28 reduces FIB size; at the edge ASN 64732 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 25,
+      "text": "Routing design 25: Using RIP with summarization at CIDR /22 reduces FIB size; at the edge ASN 65519 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 26,
+      "text": "Routing design 26: Using BGP with summarization at CIDR /28 reduces FIB size; at the edge ASN 64991 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 27,
+      "text": "Routing design 27: Using RIP with summarization at CIDR /20 reduces FIB size; at the edge ASN 64546 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 28,
+      "text": "Routing design 28: Using BGP with summarization at CIDR /23 reduces FIB size; at the edge ASN 65470 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 29,
+      "text": "Routing design 29: Using OSPF with summarization at CIDR /23 reduces FIB size; at the edge ASN 65475 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 30,
+      "text": "Routing design 30: Using OSPF with summarization at CIDR /22 reduces FIB size; at the edge ASN 64821 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 31,
+      "text": "Routing design 31: Using BGP with summarization at CIDR /28 reduces FIB size; at the edge ASN 65230 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 32,
+      "text": "Routing design 32: Using BGP with summarization at CIDR /20 reduces FIB size; at the edge ASN 65030 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 33,
+      "text": "Routing design 33: Using IS-IS with summarization at CIDR /20 reduces FIB size; at the edge ASN 65496 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 34,
+      "text": "Routing design 34: Using OSPF with summarization at CIDR /20 reduces FIB size; at the edge ASN 65310 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 35,
+      "text": "Routing design 35: Using RIP with summarization at CIDR /20 reduces FIB size; at the edge ASN 64643 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 36,
+      "text": "Routing design 36: Using OSPF with summarization at CIDR /22 reduces FIB size; at the edge ASN 64689 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 37,
+      "text": "Routing design 37: Using OSPF with summarization at CIDR /28 reduces FIB size; at the edge ASN 64858 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 38,
+      "text": "Routing design 38: Using OSPF with summarization at CIDR /28 reduces FIB size; at the edge ASN 64531 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 39,
+      "text": "Routing design 39: Using OSPF with summarization at CIDR /22 reduces FIB size; at the edge ASN 64593 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 40,
+      "text": "Routing design 40: Using RIP with summarization at CIDR /22 reduces FIB size; at the edge ASN 64836 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 1,
+      "text": "Routing design 41: Using BGP with summarization at CIDR /24 reduces FIB size; at the edge ASN 64976 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 2,
+      "text": "Routing design 42: Using OSPF with summarization at CIDR /28 reduces FIB size; at the edge ASN 64728 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 3,
+      "text": "Routing design 43: Using OSPF with summarization at CIDR /22 reduces FIB size; at the edge ASN 65181 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 4,
+      "text": "Routing design 44: Using BGP with summarization at CIDR /28 reduces FIB size; at the edge ASN 65242 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 5,
+      "text": "Routing design 45: Using RIP with summarization at CIDR /22 reduces FIB size; at the edge ASN 65446 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 6,
+      "text": "Routing design 46: Using RIP with summarization at CIDR /23 reduces FIB size; at the edge ASN 65145 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 7,
+      "text": "Routing design 47: Using OSPF with summarization at CIDR /24 reduces FIB size; at the edge ASN 65476 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 8,
+      "text": "Routing design 48: Using IS-IS with summarization at CIDR /23 reduces FIB size; at the edge ASN 65113 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 9,
+      "text": "Routing design 49: Using OSPF with summarization at CIDR /28 reduces FIB size; at the edge ASN 64829 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 10,
+      "text": "Routing design 50: Using OSPF with summarization at CIDR /23 reduces FIB size; at the edge ASN 65228 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 11,
+      "text": "Routing design 51: Using BGP with summarization at CIDR /22 reduces FIB size; at the edge ASN 64699 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 12,
+      "text": "Routing design 52: Using IS-IS with summarization at CIDR /23 reduces FIB size; at the edge ASN 64918 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 13,
+      "text": "Routing design 53: Using IS-IS with summarization at CIDR /24 reduces FIB size; at the edge ASN 64801 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 14,
+      "text": "Routing design 54: Using BGP with summarization at CIDR /23 reduces FIB size; at the edge ASN 64708 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 15,
+      "text": "Routing design 55: Using OSPF with summarization at CIDR /20 reduces FIB size; at the edge ASN 64550 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 16,
+      "text": "Routing design 56: Using BGP with summarization at CIDR /22 reduces FIB size; at the edge ASN 64658 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 17,
+      "text": "Routing design 57: Using OSPF with summarization at CIDR /24 reduces FIB size; at the edge ASN 64941 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 18,
+      "text": "Routing design 58: Using IS-IS with summarization at CIDR /28 reduces FIB size; at the edge ASN 64953 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 19,
+      "text": "Routing design 59: Using IS-IS with summarization at CIDR /28 reduces FIB size; at the edge ASN 64640 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 20,
+      "text": "Routing design 60: Using RIP with summarization at CIDR /22 reduces FIB size; at the edge ASN 64675 advertises only aggregated prefixes to minimize churn."
+    },
+    {
+      "page_no": 21,
+      "text": "Security control 1: Deploy IPS with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 22,
+      "text": "Security control 2: Deploy firewalls with least-privilege policies; handshake integrity uses CRC32 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 23,
+      "text": "Security control 3: Deploy IPS with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 24,
+      "text": "Security control 4: Deploy IDS with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 25,
+      "text": "Security control 5: Deploy zero trust with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 26,
+      "text": "Security control 6: Deploy mutual TLS with least-privilege policies; handshake integrity uses CRC32C while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 27,
+      "text": "Security control 7: Deploy IDS with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 28,
+      "text": "Security control 8: Deploy IPsec with least-privilege policies; handshake integrity uses CRC32C while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 29,
+      "text": "Security control 9: Deploy FIDO2 with least-privilege policies; handshake integrity uses CRC32C while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 30,
+      "text": "Security control 10: Deploy FIDO2 with least-privilege policies; handshake integrity uses CRC32C while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 31,
+      "text": "Security control 11: Deploy IPS with least-privilege policies; handshake integrity uses CRC32 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 32,
+      "text": "Security control 12: Deploy IPsec with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 33,
+      "text": "Security control 13: Deploy IPS with least-privilege policies; handshake integrity uses CRC32 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 34,
+      "text": "Security control 14: Deploy IPsec with least-privilege policies; handshake integrity uses CRC32C while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 35,
+      "text": "Security control 15: Deploy IPS with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 36,
+      "text": "Security control 16: Deploy IDS with least-privilege policies; handshake integrity uses CRC32 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 37,
+      "text": "Security control 17: Deploy IPS with least-privilege policies; handshake integrity uses CRC32 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 38,
+      "text": "Security control 18: Deploy IPS with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 39,
+      "text": "Security control 19: Deploy IPsec with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 40,
+      "text": "Security control 20: Deploy IPS with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 1,
+      "text": "Security control 21: Deploy firewalls with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 2,
+      "text": "Security control 22: Deploy mutual TLS with least-privilege policies; handshake integrity uses CRC32C while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 3,
+      "text": "Security control 23: Deploy zero trust with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 4,
+      "text": "Security control 24: Deploy zero trust with least-privilege policies; handshake integrity uses CRC32 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 5,
+      "text": "Security control 25: Deploy IDS with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 6,
+      "text": "Security control 26: Deploy FIDO2 with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 7,
+      "text": "Security control 27: Deploy mutual TLS with least-privilege policies; handshake integrity uses CRC32 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 8,
+      "text": "Security control 28: Deploy FIDO2 with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 9,
+      "text": "Security control 29: Deploy zero trust with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 10,
+      "text": "Security control 30: Deploy IDS with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 11,
+      "text": "Security control 31: Deploy IPsec with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 12,
+      "text": "Security control 32: Deploy IDS with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 13,
+      "text": "Security control 33: Deploy FIDO2 with least-privilege policies; handshake integrity uses CRC32 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 14,
+      "text": "Security control 34: Deploy mutual TLS with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 15,
+      "text": "Security control 35: Deploy firewalls with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 16,
+      "text": "Security control 36: Deploy mutual TLS with least-privilege policies; handshake integrity uses CRC32C while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 17,
+      "text": "Security control 37: Deploy FIDO2 with least-privilege policies; handshake integrity uses CRC32 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 18,
+      "text": "Security control 38: Deploy zero trust with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 19,
+      "text": "Security control 39: Deploy mutual TLS with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 20,
+      "text": "Security control 40: Deploy FIDO2 with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 21,
+      "text": "Security control 41: Deploy mutual TLS with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 22,
+      "text": "Security control 42: Deploy zero trust with least-privilege policies; handshake integrity uses CRC32C while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 23,
+      "text": "Security control 43: Deploy IPsec with least-privilege policies; handshake integrity uses CRC32 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 24,
+      "text": "Security control 44: Deploy mutual TLS with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 25,
+      "text": "Security control 45: Deploy IDS with least-privilege policies; handshake integrity uses CRC32 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 26,
+      "text": "Security control 46: Deploy firewalls with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 27,
+      "text": "Security control 47: Deploy IPsec with least-privilege policies; handshake integrity uses CRC32 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 28,
+      "text": "Security control 48: Deploy firewalls with least-privilege policies; handshake integrity uses CRC32C while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 29,
+      "text": "Security control 49: Deploy firewalls with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 30,
+      "text": "Security control 50: Deploy IPS with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 31,
+      "text": "Security control 51: Deploy zero trust with least-privilege policies; handshake integrity uses CRC32 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 32,
+      "text": "Security control 52: Deploy IPsec with least-privilege policies; handshake integrity uses MD5 (legacy) while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 33,
+      "text": "Security control 53: Deploy IPsec with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 34,
+      "text": "Security control 54: Deploy FIDO2 with least-privilege policies; handshake integrity uses CRC32C while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 35,
+      "text": "Security control 55: Deploy zero trust with least-privilege policies; handshake integrity uses CRC32C while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 36,
+      "text": "Security control 56: Deploy IDS with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 37,
+      "text": "Security control 57: Deploy IPS with least-privilege policies; handshake integrity uses CRC32C while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 38,
+      "text": "Security control 58: Deploy zero trust with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 39,
+      "text": "Security control 59: Deploy firewalls with least-privilege policies; handshake integrity uses SHA-256 while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 40,
+      "text": "Security control 60: Deploy FIDO2 with least-privilege policies; handshake integrity uses CRC32C while session keys rotate to limit exposure windows."
+    },
+    {
+      "page_no": 1,
+      "text": "Traffic engineering 1: LLQ prioritizes voice and interactive flows; overlays like MPLS labels stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 2,
+      "text": "Traffic engineering 2: WRED prioritizes voice and interactive flows; overlays like PPPoE stretch L2/L3 across domains, while Private Service Connect simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 3,
+      "text": "Traffic engineering 3: CBWFQ prioritizes voice and interactive flows; overlays like PPPoE stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 4,
+      "text": "Traffic engineering 4: CBWFQ prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while Transit Gateway simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 5,
+      "text": "Traffic engineering 5: WRED prioritizes voice and interactive flows; overlays like MPLS labels stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 6,
+      "text": "Traffic engineering 6: WRED prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 7,
+      "text": "Traffic engineering 7: WRED prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 8,
+      "text": "Traffic engineering 8: WRED prioritizes voice and interactive flows; overlays like PPPoE stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 9,
+      "text": "Traffic engineering 9: WRED prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while Transit Gateway simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 10,
+      "text": "Traffic engineering 10: CBWFQ prioritizes voice and interactive flows; overlays like PPPoE stretch L2/L3 across domains, while Cloud NAT simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 11,
+      "text": "Traffic engineering 11: WFQ prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while Cloud NAT simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 12,
+      "text": "Traffic engineering 12: LLQ prioritizes voice and interactive flows; overlays like VXLAN stretch L2/L3 across domains, while Cloud NAT simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 13,
+      "text": "Traffic engineering 13: LLQ prioritizes voice and interactive flows; overlays like VXLAN stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 14,
+      "text": "Traffic engineering 14: LLQ prioritizes voice and interactive flows; overlays like MPLS labels stretch L2/L3 across domains, while Private Service Connect simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 15,
+      "text": "Traffic engineering 15: LLQ prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 16,
+      "text": "Traffic engineering 16: WFQ prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 17,
+      "text": "Traffic engineering 17: WRED prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 18,
+      "text": "Traffic engineering 18: LLQ prioritizes voice and interactive flows; overlays like MPLS labels stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 19,
+      "text": "Traffic engineering 19: CBWFQ prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while Transit Gateway simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 20,
+      "text": "Traffic engineering 20: CBWFQ prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while Transit Gateway simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 21,
+      "text": "Traffic engineering 21: WRED prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 22,
+      "text": "Traffic engineering 22: LLQ prioritizes voice and interactive flows; overlays like MPLS labels stretch L2/L3 across domains, while Cloud NAT simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 23,
+      "text": "Traffic engineering 23: LLQ prioritizes voice and interactive flows; overlays like VXLAN stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 24,
+      "text": "Traffic engineering 24: LLQ prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 25,
+      "text": "Traffic engineering 25: CBWFQ prioritizes voice and interactive flows; overlays like PPPoE stretch L2/L3 across domains, while Transit Gateway simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 26,
+      "text": "Traffic engineering 26: CBWFQ prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 27,
+      "text": "Traffic engineering 27: CBWFQ prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 28,
+      "text": "Traffic engineering 28: WFQ prioritizes voice and interactive flows; overlays like PPPoE stretch L2/L3 across domains, while Cloud NAT simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 29,
+      "text": "Traffic engineering 29: LLQ prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while Cloud NAT simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 30,
+      "text": "Traffic engineering 30: WFQ prioritizes voice and interactive flows; overlays like VXLAN stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 31,
+      "text": "Traffic engineering 31: WFQ prioritizes voice and interactive flows; overlays like VXLAN stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 32,
+      "text": "Traffic engineering 32: WRED prioritizes voice and interactive flows; overlays like VXLAN stretch L2/L3 across domains, while Transit Gateway simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 33,
+      "text": "Traffic engineering 33: WRED prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 34,
+      "text": "Traffic engineering 34: WRED prioritizes voice and interactive flows; overlays like PPPoE stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 35,
+      "text": "Traffic engineering 35: WRED prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while Private Service Connect simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 36,
+      "text": "Traffic engineering 36: WFQ prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 37,
+      "text": "Traffic engineering 37: LLQ prioritizes voice and interactive flows; overlays like VXLAN stretch L2/L3 across domains, while Cloud NAT simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 38,
+      "text": "Traffic engineering 38: WFQ prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while Transit Gateway simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 39,
+      "text": "Traffic engineering 39: LLQ prioritizes voice and interactive flows; overlays like PPPoE stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 40,
+      "text": "Traffic engineering 40: LLQ prioritizes voice and interactive flows; overlays like PPPoE stretch L2/L3 across domains, while Private Service Connect simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 1,
+      "text": "Traffic engineering 41: WRED prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 2,
+      "text": "Traffic engineering 42: LLQ prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while Cloud NAT simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 3,
+      "text": "Traffic engineering 43: CBWFQ prioritizes voice and interactive flows; overlays like MPLS labels stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 4,
+      "text": "Traffic engineering 44: LLQ prioritizes voice and interactive flows; overlays like VXLAN stretch L2/L3 across domains, while Transit Gateway simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 5,
+      "text": "Traffic engineering 45: WFQ prioritizes voice and interactive flows; overlays like VXLAN stretch L2/L3 across domains, while Cloud NAT simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 6,
+      "text": "Traffic engineering 46: WRED prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while Transit Gateway simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 7,
+      "text": "Traffic engineering 47: CBWFQ prioritizes voice and interactive flows; overlays like PPPoE stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 8,
+      "text": "Traffic engineering 48: WRED prioritizes voice and interactive flows; overlays like PPPoE stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 9,
+      "text": "Traffic engineering 49: WRED prioritizes voice and interactive flows; overlays like MPLS labels stretch L2/L3 across domains, while Cloud NAT simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 10,
+      "text": "Traffic engineering 50: WFQ prioritizes voice and interactive flows; overlays like PPPoE stretch L2/L3 across domains, while Transit Gateway simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 11,
+      "text": "Traffic engineering 51: WFQ prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 12,
+      "text": "Traffic engineering 52: LLQ prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 13,
+      "text": "Traffic engineering 53: LLQ prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while Transit Gateway simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 14,
+      "text": "Traffic engineering 54: WFQ prioritizes voice and interactive flows; overlays like PPPoE stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 15,
+      "text": "Traffic engineering 55: CBWFQ prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 16,
+      "text": "Traffic engineering 56: WRED prioritizes voice and interactive flows; overlays like MPLS labels stretch L2/L3 across domains, while Cloud NAT simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 17,
+      "text": "Traffic engineering 57: WRED prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while Transit Gateway simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 18,
+      "text": "Traffic engineering 58: WFQ prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while VPC peering simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 19,
+      "text": "Traffic engineering 59: WRED prioritizes voice and interactive flows; overlays like 802.1Q VLAN tagging stretch L2/L3 across domains, while Cloud VPN simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 20,
+      "text": "Traffic engineering 60: CBWFQ prioritizes voice and interactive flows; overlays like GRE stretch L2/L3 across domains, while Cloud NAT simplifies multi‑VPC connectivity."
+    },
+    {
+      "page_no": 21,
+      "text": "Wireless brief 1: In the 5 GHz band, channel widths of 80 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 22,
+      "text": "Wireless brief 2: In the 6 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 23,
+      "text": "Wireless brief 3: In the 2.4 GHz band, channel widths of 160 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 24,
+      "text": "Wireless brief 4: In the 6 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 25,
+      "text": "Wireless brief 5: In the 5 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 26,
+      "text": "Wireless brief 6: In the 5 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 27,
+      "text": "Wireless brief 7: In the 6 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 28,
+      "text": "Wireless brief 8: In the 2.4 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 29,
+      "text": "Wireless brief 9: In the 5 GHz band, channel widths of 160 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 30,
+      "text": "Wireless brief 10: In the 5 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 31,
+      "text": "Wireless brief 11: In the 5 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 32,
+      "text": "Wireless brief 12: In the 2.4 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 33,
+      "text": "Wireless brief 13: In the 2.4 GHz band, channel widths of 80 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 34,
+      "text": "Wireless brief 14: In the 2.4 GHz band, channel widths of 160 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 35,
+      "text": "Wireless brief 15: In the 2.4 GHz band, channel widths of 160 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 36,
+      "text": "Wireless brief 16: In the 6 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 37,
+      "text": "Wireless brief 17: In the 5 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 38,
+      "text": "Wireless brief 18: In the 5 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 39,
+      "text": "Wireless brief 19: In the 5 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 40,
+      "text": "Wireless brief 20: In the 2.4 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 1,
+      "text": "Wireless brief 21: In the 5 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 2,
+      "text": "Wireless brief 22: In the 5 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 3,
+      "text": "Wireless brief 23: In the 2.4 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 4,
+      "text": "Wireless brief 24: In the 6 GHz band, channel widths of 160 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 5,
+      "text": "Wireless brief 25: In the 2.4 GHz band, channel widths of 160 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 6,
+      "text": "Wireless brief 26: In the 6 GHz band, channel widths of 80 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 7,
+      "text": "Wireless brief 27: In the 2.4 GHz band, channel widths of 80 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 8,
+      "text": "Wireless brief 28: In the 6 GHz band, channel widths of 80 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 9,
+      "text": "Wireless brief 29: In the 2.4 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 10,
+      "text": "Wireless brief 30: In the 2.4 GHz band, channel widths of 80 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 11,
+      "text": "Wireless brief 31: In the 2.4 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 12,
+      "text": "Wireless brief 32: In the 6 GHz band, channel widths of 160 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 13,
+      "text": "Wireless brief 33: In the 5 GHz band, channel widths of 160 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 14,
+      "text": "Wireless brief 34: In the 5 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 15,
+      "text": "Wireless brief 35: In the 5 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 16,
+      "text": "Wireless brief 36: In the 6 GHz band, channel widths of 160 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 17,
+      "text": "Wireless brief 37: In the 6 GHz band, channel widths of 80 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 18,
+      "text": "Wireless brief 38: In the 5 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 19,
+      "text": "Wireless brief 39: In the 5 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 20,
+      "text": "Wireless brief 40: In the 5 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 21,
+      "text": "Wireless brief 41: In the 2.4 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 22,
+      "text": "Wireless brief 42: In the 2.4 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 23,
+      "text": "Wireless brief 43: In the 6 GHz band, channel widths of 80 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 24,
+      "text": "Wireless brief 44: In the 2.4 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 25,
+      "text": "Wireless brief 45: In the 6 GHz band, channel widths of 160 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 26,
+      "text": "Wireless brief 46: In the 5 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 27,
+      "text": "Wireless brief 47: In the 5 GHz band, channel widths of 80 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 28,
+      "text": "Wireless brief 48: In the 2.4 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 29,
+      "text": "Wireless brief 49: In the 6 GHz band, channel widths of 160 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 30,
+      "text": "Wireless brief 50: In the 6 GHz band, channel widths of 80 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 31,
+      "text": "Wireless brief 51: In the 2.4 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 32,
+      "text": "Wireless brief 52: In the 2.4 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 33,
+      "text": "Wireless brief 53: In the 2.4 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 34,
+      "text": "Wireless brief 54: In the 6 GHz band, channel widths of 80 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 35,
+      "text": "Wireless brief 55: In the 2.4 GHz band, channel widths of 160 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 36,
+      "text": "Wireless brief 56: In the 6 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 37,
+      "text": "Wireless brief 57: In the 2.4 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 38,
+      "text": "Wireless brief 58: In the 6 GHz band, channel widths of 20 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 39,
+      "text": "Wireless brief 59: In the 6 GHz band, channel widths of 160 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    },
+    {
+      "page_no": 40,
+      "text": "Wireless brief 60: In the 2.4 GHz band, channel widths of 40 MHz trade range for throughput; DFS rules may constrain channel selection to avoid radar."
+    }
+  ],
+  "tables": [
+    {
+      "page_no": 3,
+      "header": "Layer\tRepresentative Protocols",
+      "headers": [
+        "Layer",
+        "Representative Protocols"
+      ],
+      "rows": [
+        [
+          "Physical",
+          "HTTP/2, POP3, TLS 1.3"
+        ],
+        [
+          "Data Link",
+          "DNS, HTTP/1.1, NTP"
+        ],
+        [
+          "Network",
+          "HTTP/3 (QUIC), IMAP, POP3"
+        ],
+        [
+          "Transport",
+          "HTTP/3 (QUIC), NTP, POP3"
+        ],
+        [
+          "Session",
+          "DNS, POP3, SMTP"
+        ],
+        [
+          "Presentation",
+          "DNS, HTTP/3 (QUIC), IMAP"
+        ],
+        [
+          "Application",
+          "DNS, HTTP/3 (QUIC), SSH"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "OSI layers with example application protocols"
+    },
+    {
+      "page_no": 6,
+      "header": "Protocol\tDefault Port",
+      "headers": [
+        "Protocol",
+        "Default Port"
+      ],
+      "rows": [
+        [
+          "HTTP",
+          "80"
+        ],
+        [
+          "HTTPS",
+          "443"
+        ],
+        [
+          "SSH",
+          "22"
+        ],
+        [
+          "DNS",
+          "53"
+        ],
+        [
+          "SMTP",
+          "25"
+        ],
+        [
+          "IMAP",
+          "143"
+        ],
+        [
+          "POP3",
+          "110"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Common application protocols and well-known ports"
+    },
+    {
+      "page_no": 9,
+      "header": "RTT (ms)\tBandwidth (Mbps)\tBDP (KB)",
+      "headers": [
+        "RTT (ms)",
+        "Bandwidth (Mbps)",
+        "BDP (KB)"
+      ],
+      "rows": [
+        [
+          "10",
+          "10",
+          "12"
+        ],
+        [
+          "10",
+          "100",
+          "125"
+        ],
+        [
+          "10",
+          "1000",
+          "1250"
+        ],
+        [
+          "20",
+          "10",
+          "25"
+        ],
+        [
+          "20",
+          "100",
+          "250"
+        ],
+        [
+          "20",
+          "1000",
+          "2500"
+        ],
+        [
+          "50",
+          "10",
+          "62"
+        ],
+        [
+          "50",
+          "100",
+          "625"
+        ],
+        [
+          "50",
+          "1000",
+          "6250"
+        ],
+        [
+          "100",
+          "10",
+          "125"
+        ],
+        [
+          "100",
+          "100",
+          "1250"
+        ],
+        [
+          "100",
+          "1000",
+          "12500"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Bandwidth‑delay product examples"
+    },
+    {
+      "page_no": 12,
+      "header": "TCP State\tDescription",
+      "headers": [
+        "TCP State",
+        "Description"
+      ],
+      "rows": [
+        [
+          "SYN-SENT",
+          "Behavior of syn-sent in the connection lifecycle"
+        ],
+        [
+          "SYN-RECEIVED",
+          "Behavior of syn-received in the connection lifecycle"
+        ],
+        [
+          "ESTABLISHED",
+          "Behavior of established in the connection lifecycle"
+        ],
+        [
+          "FIN-WAIT-1",
+          "Behavior of fin-wait-1 in the connection lifecycle"
+        ],
+        [
+          "FIN-WAIT-2",
+          "Behavior of fin-wait-2 in the connection lifecycle"
+        ],
+        [
+          "TIME-WAIT",
+          "Behavior of time-wait in the connection lifecycle"
+        ],
+        [
+          "CLOSE-WAIT",
+          "Behavior of close-wait in the connection lifecycle"
+        ],
+        [
+          "LAST-ACK",
+          "Behavior of last-ack in the connection lifecycle"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "TCP finite state machine summary"
+    },
+    {
+      "page_no": 15,
+      "header": "CIDR\tUsable Hosts",
+      "headers": [
+        "CIDR",
+        "Usable Hosts"
+      ],
+      "rows": [
+        [
+          "/30",
+          "2"
+        ],
+        [
+          "/29",
+          "6"
+        ],
+        [
+          "/28",
+          "14"
+        ],
+        [
+          "/27",
+          "30"
+        ],
+        [
+          "/26",
+          "62"
+        ],
+        [
+          "/24",
+          "254"
+        ],
+        [
+          "/23",
+          "510"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Subnet sizes by CIDR prefix length"
+    },
+    {
+      "page_no": 18,
+      "header": "802.11 Channel Width\tMax PHY Rate (MCS dependent)",
+      "headers": [
+        "Channel Width",
+        "Max PHY Rate (indicative)"
+      ],
+      "rows": [
+        [
+          "20 MHz",
+          "~144 Mbps"
+        ],
+        [
+          "40 MHz",
+          "~300 Mbps"
+        ],
+        [
+          "80 MHz",
+          "~866 Mbps"
+        ],
+        [
+          "160 MHz",
+          "~2 Gbps"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Indicative Wi‑Fi throughput vs channel width"
+    },
+    {
+      "page_no": 21,
+      "header": "Encapsulation\tUse Case",
+      "headers": [
+        "Encapsulation",
+        "Use Case"
+      ],
+      "rows": [
+        [
+          "802.1Q VLAN tagging",
+          "Typical use of 802.1Q VLAN tagging across data centers/ISPs"
+        ],
+        [
+          "VXLAN",
+          "Typical use of VXLAN across data centers/ISPs"
+        ],
+        [
+          "GRE",
+          "Typical use of GRE across data centers/ISPs"
+        ],
+        [
+          "MPLS labels",
+          "Typical use of MPLS labels across data centers/ISPs"
+        ],
+        [
+          "PPPoE",
+          "Typical use of PPPoE across data centers/ISPs"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Tunneling/overlay techniques and typical usage"
+    },
+    {
+      "page_no": 24,
+      "header": "QoS Mechanism\tNotes",
+      "headers": [
+        "QoS Mechanism",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "WFQ",
+          "WFQ handling for voice/video and interactive flows"
+        ],
+        [
+          "CBWFQ",
+          "CBWFQ handling for voice/video and interactive flows"
+        ],
+        [
+          "LLQ",
+          "LLQ handling for voice/video and interactive flows"
+        ],
+        [
+          "WRED",
+          "WRED handling for voice/video and interactive flows"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Traffic management mechanisms"
+    },
+    {
+      "page_no": 27,
+      "header": "Hash/Checksum\tWhere Used",
+      "headers": [
+        "Hash/Checksum",
+        "Where Used"
+      ],
+      "rows": [
+        [
+          "CRC32",
+          "CRC32 verification in frames, segments, or TLS handshakes"
+        ],
+        [
+          "CRC32C",
+          "CRC32C verification in frames, segments, or TLS handshakes"
+        ],
+        [
+          "MD5 (legacy)",
+          "MD5 (legacy) verification in frames, segments, or TLS handshakes"
+        ],
+        [
+          "SHA-256",
+          "SHA-256 verification in frames, segments, or TLS handshakes"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Integrity checks across the stack"
+    },
+    {
+      "page_no": 30,
+      "header": "Cloud Networking Feature\tPurpose",
+      "headers": [
+        "Cloud Networking Feature",
+        "Purpose"
+      ],
+      "rows": [
+        [
+          "Cloud NAT",
+          "Role of Cloud NAT in VPC connectivity and control"
+        ],
+        [
+          "VPC peering",
+          "Role of VPC peering in VPC connectivity and control"
+        ],
+        [
+          "Private Service Connect",
+          "Role of Private Service Connect in VPC connectivity and control"
+        ],
+        [
+          "Transit Gateway",
+          "Role of Transit Gateway in VPC connectivity and control"
+        ],
+        [
+          "Cloud VPN",
+          "Role of Cloud VPN in VPC connectivity and control"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Cloud-native networking features"
+    }
+  ],
+  "images": [
+    {
+      "page_no": 2,
+      "caption": "OSI model diagram showing seven layers",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 5,
+      "caption": "TCP three-way handshake with SYN, SYN‑ACK, ACK",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 8,
+      "caption": "BGP peering between autonomous systems with route advertisements",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 11,
+      "caption": "DNS resolution flow with recursive and authoritative servers",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 14,
+      "caption": "Wi‑Fi spectrum and channel allocation across 2.4/5/6 GHz",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 17,
+      "caption": "IPsec tunnel mode between gateways",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 20,
+      "caption": "SDN controller programming the data plane via OpenFlow",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 23,
+      "caption": "Anycast DNS architecture with global edge POPs",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 26,
+      "caption": "VXLAN overlay across data centers",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 29,
+      "caption": "Zero trust access with mutual TLS and device posture checks",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    }
+  ]
+}

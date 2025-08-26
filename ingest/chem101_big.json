@@ -1,0 +1,2299 @@
+{
+  "doc_id": "chem101_big",
+  "title": "Chemistry 101 (Extended)",
+  "version": "v1",
+  "num_pages": 40,
+  "paragraphs": [
+    {
+      "page_no": 1,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 2,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 3,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 4,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 5,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 6,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 7,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 8,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 9,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 10,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 11,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 12,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 13,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 14,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 15,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 16,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 17,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 18,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 19,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 20,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 21,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 22,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 23,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 24,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 25,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 26,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 27,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 28,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 29,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 30,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 31,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 32,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 33,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 34,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 35,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 36,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 37,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 38,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 39,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 40,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 1,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 2,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 3,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 4,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 5,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 6,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 7,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 8,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 9,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 10,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 11,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 12,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 13,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 14,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 15,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 16,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 17,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 18,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 19,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 20,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 21,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 22,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 23,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 24,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 25,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 26,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 27,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 28,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 29,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 30,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 31,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 32,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 33,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 34,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 35,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 36,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 37,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 38,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 39,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 40,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 1,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 2,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 3,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 4,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 5,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 6,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 7,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 8,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 9,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 10,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 11,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 12,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 13,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 14,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 15,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 16,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 17,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 18,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 19,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 20,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 21,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 22,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 23,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 24,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 25,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 26,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 27,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 28,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 29,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 30,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 31,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 32,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 33,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 34,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 35,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 36,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 37,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 38,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 39,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 40,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 1,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 2,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 3,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 4,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 5,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 6,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 7,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 8,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 9,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 10,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 11,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 12,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 13,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 14,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 15,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 16,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 17,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 18,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 19,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 20,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 21,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 22,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 23,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 24,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 25,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 26,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 27,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 28,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 29,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 30,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 31,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 32,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 33,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 34,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 35,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 36,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 37,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 38,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 39,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 40,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 1,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 2,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 3,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 4,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 5,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 6,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 7,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 8,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 9,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 10,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 11,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 12,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 13,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 14,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 15,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 16,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 17,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 18,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 19,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 20,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 21,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 22,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 23,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 24,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 25,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 26,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 27,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 28,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 29,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 30,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 31,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 32,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 33,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 34,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 35,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 36,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 37,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 38,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 39,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 40,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 1,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 2,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 3,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 4,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 5,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 6,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 7,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 8,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 9,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 10,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 11,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 12,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 13,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 14,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 15,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 16,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 17,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 18,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 19,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 20,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 21,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 22,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 23,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 24,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 25,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 26,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 27,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 28,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 29,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 30,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 31,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 32,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 33,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 34,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 35,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 36,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 37,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 38,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 39,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 40,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 1,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 2,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 3,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 4,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 5,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 6,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 7,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 8,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 9,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 10,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 11,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 12,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 13,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 14,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 15,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 16,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 17,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 18,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 19,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 20,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 21,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 22,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 23,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 24,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 25,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 26,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 27,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 28,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 29,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 30,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 31,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 32,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 33,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 34,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 35,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 36,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 37,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 38,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 39,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 40,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 1,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 2,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 3,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 4,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 5,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 6,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 7,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 8,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 9,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 10,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 11,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 12,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 13,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 14,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 15,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 16,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 17,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 18,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 19,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 20,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 21,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 22,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 23,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 24,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 25,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 26,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 27,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 28,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 29,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 30,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 31,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 32,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 33,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 34,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 35,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 36,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 37,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 38,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 39,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 40,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 1,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 2,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 3,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 4,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 5,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 6,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 7,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 8,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 9,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 10,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 11,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 12,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 13,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 14,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 15,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 16,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 17,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 18,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 19,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 20,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 21,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 22,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 23,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 24,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 25,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 26,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 27,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 28,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 29,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 30,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 31,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 32,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 33,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 34,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 35,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 36,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 37,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 38,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 39,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 40,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 1,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 2,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 3,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 4,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 5,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 6,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 7,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 8,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 9,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 10,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 11,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 12,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 13,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 14,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 15,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 16,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 17,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 18,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 19,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 20,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 21,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 22,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 23,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 24,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 25,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 26,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 27,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 28,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 29,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 30,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 31,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 32,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 33,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 34,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 35,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 36,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 37,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 38,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 39,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 40,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 1,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 2,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 3,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 4,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 5,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 6,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 7,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 8,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 9,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 10,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 11,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 12,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 13,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 14,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 15,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 16,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 17,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 18,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 19,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 20,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 21,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 22,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 23,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 24,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 25,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 26,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 27,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 28,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 29,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 30,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 31,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 32,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 33,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 34,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 35,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 36,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 37,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    },
+    {
+      "page_no": 38,
+      "text": "Chemical kinetics: Chemical kinetics quantifies how fast reactions proceed and which molecular events limit the overall rate. The rate constant k often follows the Arrhenius equation k = A * exp(-Ea/(R*T)). Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 39,
+      "text": "Chemical kinetics: Reaction mechanisms propose elementary steps; the slowest step is rate determining. Intermediates form and decay rapidly."
+    },
+    {
+      "page_no": 40,
+      "text": "Chemical kinetics: Temperature dependence of k is captured by the Arrhenius plot ln k vs 1/T; the slope is -Ea/R and the intercept is ln A. Experimental Arrhenius plots provide straight lines enabling extraction of Ea from the slope."
+    },
+    {
+      "page_no": 1,
+      "text": "Chemical kinetics: Catalysts lower the activation energy Ea by stabilizing the transition state; they are not consumed overall."
+    },
+    {
+      "page_no": 2,
+      "text": "Rate laws: A general rate law has the form rate = k [A]^m [B]^n. The exponents m and n are orders, found experimentally."
+    },
+    {
+      "page_no": 3,
+      "text": "Rate laws: First-order: ln[A]_t = ln[A]_0 - kt, so a plot of ln[A] vs time is linear with slope -k."
+    },
+    {
+      "page_no": 4,
+      "text": "Rate laws: Zero-order: [A] decreases linearly with time and t1/2 = [A]_0 / (2k). Second-order: 1/[A]_t = 1/[A]_0 + kt."
+    },
+    {
+      "page_no": 5,
+      "text": "Equilibrium: At equilibrium, forward and reverse rates are equal; K relates to standard Gibbs energy via ΔG° = -RT ln K."
+    },
+    {
+      "page_no": 6,
+      "text": "Equilibrium: Le Châtelier's principle predicts the shift direction when T, P, or concentrations change."
+    },
+    {
+      "page_no": 7,
+      "text": "Thermodynamics: Enthalpy (H), entropy (S), and Gibbs energy (G) govern spontaneity: ΔG = ΔH - TΔS. Exergonic processes have ΔG < 0."
+    },
+    {
+      "page_no": 8,
+      "text": "Thermodynamics: Calorimetry measures ΔH for reactions; heat capacities relate temperature change to energy input."
+    },
+    {
+      "page_no": 9,
+      "text": "Acids and bases: Brønsted–Lowry: acids donate protons and bases accept them. The Henderson–Hasselbalch equation relates pH, pKa, and buffer ratio."
+    },
+    {
+      "page_no": 10,
+      "text": "Acids and bases: Strong acids dissociate nearly completely; weak acids have Ka < 1 and exhibit partial dissociation."
+    },
+    {
+      "page_no": 11,
+      "text": "Electrochemistry: In galvanic cells, spontaneous redox reactions generate electrical work. The Nernst equation accounts for nonstandard concentrations. At 298 K, 0.05916 V is a useful factor for base-10 logarithms."
+    },
+    {
+      "page_no": 12,
+      "text": "Electrochemistry: Standard reduction potentials E° allow calculation of cell voltage E°_cell = E°_cathode − E°_anode."
+    },
+    {
+      "page_no": 13,
+      "text": "Organic chemistry: SN1 reactions proceed via carbocation intermediates; SN2 reactions are concerted with backside attack and inversion of configuration."
+    },
+    {
+      "page_no": 14,
+      "text": "Organic chemistry: Eliminations (E1/E2) compete with substitutions; selectivity depends on base strength, substrate, and solvent."
+    },
+    {
+      "page_no": 15,
+      "text": "Spectroscopy: IR spectroscopy probes bond vibrations; strong C=O stretches appear near 1700 cm^-1 and broad O–H near 3200–3600 cm^-1."
+    },
+    {
+      "page_no": 16,
+      "text": "Spectroscopy: 1H NMR: chemical shift indicates environment; splitting patterns follow the n+1 rule for equivalent neighbors."
+    },
+    {
+      "page_no": 17,
+      "text": "Laboratory techniques: Titrations determine unknown concentrations using standardized titrants and indicators or potentiometric endpoints."
+    },
+    {
+      "page_no": 18,
+      "text": "Laboratory techniques: Chromatography separates components by partitioning between stationary and mobile phases; efficiency relates to plate height."
+    },
+    {
+      "page_no": 19,
+      "text": "Safety: Always consult SDS. Wear goggles, lab coat, and gloves appropriate to the hazards in use."
+    },
+    {
+      "page_no": 20,
+      "text": "Safety: Segregate flammables, oxidizers, and corrosives; ensure secondary containment and ventilation."
+    }
+  ],
+  "tables": [
+    {
+      "page_no": 2,
+      "header": "Temperature (K)\tRate constant k (s^-1)",
+      "headers": [
+        "Temperature (K)",
+        "Rate constant k (s^-1)"
+      ],
+      "rows": [
+        [
+          "290",
+          "0.010"
+        ],
+        [
+          "300",
+          "0.011"
+        ],
+        [
+          "310",
+          "0.012"
+        ],
+        [
+          "320",
+          "0.014"
+        ],
+        [
+          "330",
+          "0.015"
+        ],
+        [
+          "340",
+          "0.016"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Arrhenius-style temperature dependence of k"
+    },
+    {
+      "page_no": 5,
+      "header": "Concentration (M)\tInitial rate (M s^-1)",
+      "headers": [
+        "Concentration (M)",
+        "Initial rate (M s^-1)"
+      ],
+      "rows": [
+        [
+          "0.10",
+          "0.0002"
+        ],
+        [
+          "0.20",
+          "0.0006"
+        ],
+        [
+          "0.30",
+          "0.0013"
+        ],
+        [
+          "0.40",
+          "0.0024"
+        ],
+        [
+          "0.50",
+          "0.0037"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Initial rate vs concentration for a second-order process"
+    },
+    {
+      "page_no": 8,
+      "header": "Buffer ratio [A-]/[HA]\tpH",
+      "headers": [
+        "[A-]/[HA]",
+        "pH"
+      ],
+      "rows": [
+        [
+          "0.1",
+          "6.20"
+        ],
+        [
+          "0.5",
+          "6.90"
+        ],
+        [
+          "1",
+          "7.20"
+        ],
+        [
+          "2",
+          "7.50"
+        ],
+        [
+          "10",
+          "8.20"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Henderson–Hasselbalch example for pKa = 7.20"
+    },
+    {
+      "page_no": 11,
+      "header": "Half-life t1/2 (s)\tOrder",
+      "headers": [
+        "t1/2 (s)",
+        "Order"
+      ],
+      "rows": [
+        [
+          "constant",
+          "first"
+        ],
+        [
+          "increases with [A]_0",
+          "second"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Qualitative half-life behavior by reaction order"
+    },
+    {
+      "page_no": 14,
+      "header": "E° (V)\tReaction",
+      "headers": [
+        "E° (V)",
+        "Reaction"
+      ],
+      "rows": [
+        [
+          "+0.80",
+          "Ag+ + e- -> Ag(s)"
+        ],
+        [
+          "+0.34",
+          "Cu2+ + 2e- -> Cu(s)"
+        ],
+        [
+          "-0.44",
+          "Fe2+ + 2e- -> Fe(s)"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Selected standard reduction potentials"
+    },
+    {
+      "page_no": 17,
+      "header": "Solvent\tDielectric constant (20 °C)",
+      "headers": [
+        "Solvent",
+        "ε"
+      ],
+      "rows": [
+        [
+          "Water",
+          "80"
+        ],
+        [
+          "Ethanol",
+          "24"
+        ],
+        [
+          "Acetone",
+          "21"
+        ],
+        [
+          "Hexane",
+          "2"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Common solvents and relative permittivity"
+    },
+    {
+      "page_no": 20,
+      "header": "Spectral region\tFunctional group",
+      "headers": [
+        "IR region (cm^-1)",
+        "Functional group"
+      ],
+      "rows": [
+        [
+          "~3300",
+          "O–H/N–H stretches"
+        ],
+        [
+          "~2250",
+          "C≡N/C≡C"
+        ],
+        [
+          "~1700",
+          "C=O"
+        ],
+        [
+          "~1600",
+          "C=C"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "IR fingerprint regions and assignments"
+    },
+    {
+      "page_no": 22,
+      "header": "Substrate\tSN1 tendency\tSN2 tendency",
+      "headers": [
+        "Substrate",
+        "SN1 tendency",
+        "SN2 tendency"
+      ],
+      "rows": [
+        [
+          "Me",
+          "low",
+          "high"
+        ],
+        [
+          "1°",
+          "low",
+          "high"
+        ],
+        [
+          "2°",
+          "medium",
+          "medium"
+        ],
+        [
+          "3°",
+          "high",
+          "low"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Qualitative substitution tendencies"
+    },
+    {
+      "page_no": 25,
+      "header": "Hazard class\tStorage guidance",
+      "headers": [
+        "Class",
+        "Guidance"
+      ],
+      "rows": [
+        [
+          "Flammable",
+          "Store in flammable cabinet, away from oxidizers."
+        ],
+        [
+          "Oxidizer",
+          "Segregate from organics and reducers."
+        ],
+        [
+          "Corrosive",
+          "Use secondary containment and corrosion-resistant shelves."
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Safety storage quick reference"
+    },
+    {
+      "page_no": 28,
+      "header": "Common constants\tValue",
+      "headers": [
+        "Constant",
+        "Value"
+      ],
+      "rows": [
+        [
+          "R",
+          "8.314 J mol^-1 K^-1"
+        ],
+        [
+          "NA",
+          "6.022×10^23 mol^-1"
+        ],
+        [
+          "F",
+          "96485 C mol^-1"
+        ]
+      ],
+      "bbox": {
+        "x1": 120,
+        "y1": 300,
+        "x2": 760,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      },
+      "caption": "Frequently used constants in general chemistry"
+    }
+  ],
+  "images": [
+    {
+      "page_no": 3,
+      "caption": "Energy diagram showing reactants, transition state, and products",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 6,
+      "caption": "Arrhenius plot ln k vs 1/T with slope -Ea/R",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 9,
+      "caption": "Phase diagram with triple point and critical point",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 12,
+      "caption": "Titration curve of a weak acid with strong base",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 15,
+      "caption": "Electrochemical cell with anode, cathode, and salt bridge",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 18,
+      "caption": "SN2 reaction coordinate showing backside attack and inversion",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 21,
+      "caption": "IR spectrum highlighting carbonyl and hydroxyl regions",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    },
+    {
+      "page_no": 24,
+      "caption": "1H NMR multiplets illustrating the n+1 rule",
+      "bbox": {
+        "x1": 100,
+        "y1": 200,
+        "x2": 700,
+        "y2": 540,
+        "width": 840,
+        "height": 1188
+      }
+    }
+  ]
+}

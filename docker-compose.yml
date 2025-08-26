@@ -1,0 +1,44 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: pdfsearch-db
+    environment:
+      POSTGRES_USER: pdfuser
+      POSTGRES_PASSWORD: pdfpass
+      POSTGRES_DB: pdfsearch
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./db/pgdata:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/00-init.sql
+  adminer:
+    image: adminer:latest
+    container_name: pdfsearch-adminer
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+  api:
+    build:
+      context: .
+      dockerfile: api/Dockerfile
+    container_name: pdfsearch-api
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+
+  etl:
+    build:
+      context: .
+      dockerfile: etl/Dockerfile
+    container_name: pdfsearch-etl
+    env_file:
+      - .env
+    depends_on:
+      - db
+    working_dir: /app
+    volumes:
+      - ./ingest:/app/ingest

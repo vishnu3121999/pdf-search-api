@@ -1,0 +1,56 @@
+openapi: 3.1.0
+info:
+  title: PDF Search API
+  version: "1.0.0"
+servers:
+  - url: http://localhost:8000
+paths:
+  /v1/docs/{doc_id}:
+    get:
+      security:
+        - bearerAuth: []
+      parameters:
+        - in: path
+          name: doc_id
+          required: true
+          schema: { type: string }
+      responses:
+        '200':
+          description: Document metadata
+  /v1/docs/{doc_id}/search:
+    post:
+      security:
+        - bearerAuth: []
+      parameters:
+        - in: path
+          name: doc_id
+          required: true
+          schema: { type: string }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                query: { type: string }
+                filters:
+                  type: object
+                  properties:
+                    types:
+                      type: array
+                      items: { type: string, enum: [paragraph, table, image] }
+                    page_range:
+                      type: array
+                      items: { type: integer }
+                top_k: { type: integer }
+                include_snippets: { type: boolean }
+      responses:
+        '200':
+          description: Search results
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
